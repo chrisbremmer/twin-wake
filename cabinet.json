@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-twin-wake-81552664",
+  "title": "Twin Wake",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-twin-wake-81552664-a.gbc",
+      "sha256": "815526642333ea64b545739fde987423cdf5de3878fca382f0ba2bdf5a47e25c",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Side-scrolling space shooter"
+  ],
+  "description": "Your echo flies one second behind. Hold one eye in your sights, then dash to the other so each ship hits a different eye together.",
+  "controls": [
+    "D-pad steers",
+    "Hold A to fire",
+    "Hold B to deploy the echo while firing",
+    "Start launches, pauses or retries"
+  ],
+  "instructions": "Survive two waves and break two pairs of eyes on each gate before time runs out. Three kills earn a rapid cannon.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/twin-wake",
+  "tags": [
+    "Game jam"
+  ]
+}
